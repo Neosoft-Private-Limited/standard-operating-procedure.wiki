@@ -6,7 +6,7 @@ View | Areas | Stages
 ------------ | ------------- | -------------- 
 <img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="250" height="250"> | <ul><li>Organization Culture</li><li>Team Agility</li><li>Collaboration</li><li>DevSecOps Practice</li><li>Architecture and Design</li><li>Standardization</li></ul> | <ul><li>Level 1</li><li>Level 2</li><li>Level 3</li><li>Level 4</li><li>Level 5</li><li>Level 6</li></ul> 
 
-### CoE Culture
+### We are one team
 Culture involves closer collaboration and a shared responsibility between development and operations for the products we create and maintain. This helps us to align people, processes, and tools toward a more unified customer focus. Emphasizes continuous learning and continuous improvement, especially through team autonomy, fast feedback, high empathy and trust, and cross-team collaboration. We take pride in [our culture](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-we-work%3F#common-culture).
 
 ### Team Agility
