@@ -9,7 +9,7 @@ View | Areas | Stages
 ### Organization Culture
 Involves closer collaboration and a shared responsibility between development and operations for the products they create and maintain. This helps companies align their people, processes, and tools toward a more unified customer focus. This emphasizes continuous learning and continuous improvement, especially through team autonomy, fast feedback, high empathy and trust, and cross-team collaboration
 
-## Team Agility
+### Team Agility
 Team Agility is based on principles which have proven to be valuable and recognizes no one-size-fits-all. It is defined by looking at what is needed to be accomplished at the team level and then incorporates practices when appropriate. This enables a concrete set of practices while being tailored for the teams using it.
 
 
