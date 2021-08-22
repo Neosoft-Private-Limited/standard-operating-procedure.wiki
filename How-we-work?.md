@@ -6,9 +6,8 @@
 
 ## Agile team
 * How we [work and our values](https://www.youtube.com/watch?v=CoaoQfBG1Nk)
-
-* Definition of Ready & Definition of Done
-* How to split user story 
-* How to estimate
-* How to Agile Retrospectives : Speed Boat Retrospective
+* What is [Definition of Ready & Definition of Done](https://www.youtube.com/watch?v=4uHoW3c2EFs)
+* How to [split user story](https://www.youtube.com/watch?v=ZHtSogsF8Yc) 
+* Learn [how to estimation](https://www.youtube.com/watch?v=vvr-Fd1xYCI)
 * Estimation [guidance](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-to-estimate)
+* How to Retrospectives : [Speed Boat Retrospective](https://www.youtube.com/watch?v=a2DtgLIdxiQ) practice
