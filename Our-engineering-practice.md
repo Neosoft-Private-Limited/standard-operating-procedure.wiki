@@ -22,4 +22,4 @@ Security has traditionally been the final hurdle in the development life cycle. 
 ### Architecture and Design
 
 ### Standardization
-Standardization in the development of software will improve the efficiency of the development project by the virtues of applying a learned procedure and tight controls. See our [initiative] (https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/Where-to-contribute) as ecosystem to evolve and adapt with Open Source in mind.
+Standardization in the development of software will improve the efficiency of the development project by the virtues of applying a learned procedure and tight controls. See our [initiative](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/Where-to-contribute) as ecosystem to evolve and adapt with Open Source in mind.
