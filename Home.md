@@ -4,8 +4,8 @@ The Contributor Guide provides detailed instruction on how to get your ideas and
 1. [Find something](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/Where-to-contribute) to work on (What's your interest)
 1. Start a discussion
 1. Create an issue from discussion
-1. How to open a pull request
-
+1. How to [open a pull request](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-to-create-pull-request)
+1. How do [we work](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-we-work%3F)
 
 ### Membership
 
