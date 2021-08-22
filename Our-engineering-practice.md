@@ -2,8 +2,8 @@
 
 ## Organization maturity
 
-View | Areas | Level
+View | Areas | Stages
 ------------ | ------------- | -------------- 
-<img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="300" height="300"> | a | a | 
+<img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="250" height="250"> | <ul><li>Organization Culture</li><li>Team Agility</li><li>Collaboration</li><li>DevSecOps Practice</li><li>Architecture and Design</li><li>Standardization</li></ul> | <ul><li>Level 1</li><li>Level 2</li><li>Level 3</li><li>Level 4</li><li>Level 5</li><li>Level 6</li></ul> 
 
 
