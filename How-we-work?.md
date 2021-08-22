@@ -1,10 +1,10 @@
-## Common
+## Common culture
 
 * We are [Highly effective and High Performing](https://www.youtube.com/watch?v=cJ8aia6PmWk) team
 * We are [self managing](https://www.youtube.com/watch?v=ddZc4kDn_-I) team
 * [Habits](https://www.youtube.com/watch?v=WFc08j9eorQ) we practice
 
-## Agile team
+## Team practice
 * How we [work and our values](https://www.youtube.com/watch?v=CoaoQfBG1Nk)
 * What is [Definition of Ready & Definition of Done](https://www.youtube.com/watch?v=4uHoW3c2EFs)
 * How to [split user story](https://www.youtube.com/watch?v=ZHtSogsF8Yc) 
