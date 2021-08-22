@@ -1,6 +1,6 @@
 **Moving fast** is key for **success of any business** but it's not free when we deal with people. Organization Culture, Collaboration, Team Agility, Standardization, DevSecOps Practices and Architecture design are core to function. 
 
-## Organization maturity
+### Organization maturity
 
 View | Areas | Stages
 ------------ | ------------- | -------------- 
