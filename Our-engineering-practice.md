@@ -2,6 +2,8 @@
 
 ## Organization maturity
 
-<img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="300" height="300">
+View | Areas | Level
+------------ | ------------- | -------------- 
+<img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="300" height="300"> | a | a | 
 
 
