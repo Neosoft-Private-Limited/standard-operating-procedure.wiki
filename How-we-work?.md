@@ -1,6 +1,6 @@
 ## Common culture
 
-* We are [Highly effective and High Performing](https://www.youtube.com/watch?v=cJ8aia6PmWk) team
+* We are [highly effective and high performing](https://www.youtube.com/watch?v=cJ8aia6PmWk) team
 * We are [self managing](https://www.youtube.com/watch?v=ddZc4kDn_-I) team
 * [Habits](https://www.youtube.com/watch?v=WFc08j9eorQ) we practice
 
