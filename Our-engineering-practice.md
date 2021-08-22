@@ -19,4 +19,7 @@ The importance of collaboration and transparency can’t be overstated. While au
 ### DevSecOps Practice
 Security has traditionally been the final hurdle in the development life cycle. Iterative development workflows can make security a release bottleneck. Customers don't have enough security people to test all of their code, and hiring more security analysts won't automatically reduce the friction between app sec and engineering teams. Only testing major releases, or limiting tests to certain apps, leaves weak spots hackers can exploit. They need a way to **balance risk and business agility**. Instead of waiting for security at the end of the development process, they want to **include it within their DevOps workflow**.
 
+### Architecture and Design
 
+### Standardization
+Standardization in the development of software will improve the efficiency of the development project by the virtues of applying a learned procedure and tight controls. See our [initiative] (https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/Where-to-contribute) as ecosystem to evolve and adapt with Open Source in mind.
