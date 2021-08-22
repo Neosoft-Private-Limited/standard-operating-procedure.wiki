@@ -6,8 +6,8 @@ View | Areas | Stages
 ------------ | ------------- | -------------- 
 <img src="https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/OrgMaturity.png" width="250" height="250"> | <ul><li>Organization Culture</li><li>Team Agility</li><li>Collaboration</li><li>DevSecOps Practice</li><li>Architecture and Design</li><li>Standardization</li></ul> | <ul><li>Level 1</li><li>Level 2</li><li>Level 3</li><li>Level 4</li><li>Level 5</li><li>Level 6</li></ul> 
 
-### O
-
+### Organization Culture
+Involves closer collaboration and a shared responsibility between development and operations for the products they create and maintain. This helps companies align their people, processes, and tools toward a more unified customer focus. This emphasizes continuous learning and continuous improvement, especially through team autonomy, fast feedback, high empathy and trust, and cross-team collaboration
 
 ### DevSecOps Practice
 Security has traditionally been the final hurdle in the development life cycle. Iterative development workflows can make security a release bottleneck. Customers don't have enough security people to test all of their code, and hiring more security analysts won't automatically reduce the friction between app sec and engineering teams. Only testing major releases, or limiting tests to certain apps, leaves weak spots hackers can exploit. They need a way to **balance risk and business agility**. Instead of waiting for security at the end of the development process, they want to **include it within their DevOps workflow**.
