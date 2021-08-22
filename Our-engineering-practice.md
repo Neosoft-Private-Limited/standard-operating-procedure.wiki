@@ -13,7 +13,7 @@ Involves closer collaboration and a shared responsibility between development an
 Team Agility is based on principles which have proven to be valuable and recognizes no one-size-fits-all. It is defined by looking at what is needed to be accomplished at the team level and then incorporates practices when appropriate. This enables a concrete set of practices while being tailored for the teams using it. External read -> [Don’t Let Teamwork Get in the Way of Agility](https://hbr.org/2020/05/dont-let-teamwork-get-in-the-way-of-agility), by HBR
 
 ### Collaboration
-The importance of collaboration and transparency can’t be overstated. While automation and the efficient use of applications and services is an important part of DevOps, the human element behind DevOps can’t be ignored. Planning, staging environments, testing and systems in production leads to a holistic understanding of your architecture and services, driving organizational knowledge, operational efficiency, and business value.
+The importance of collaboration and transparency can’t be overstated. While automation and the efficient use of applications and services is an important part, the human element behind can’t be ignored. Planning, staging environments, testing and systems in production leads to a holistic understanding of your architecture and services, driving organizational knowledge, operational efficiency, and business value.
 
 
 ### DevSecOps Practice
