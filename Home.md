@@ -1,4 +1,6 @@
-## Contribute
+How to get started with NeoSOFT Technologies (CoE) contribution
+
+### Contribute
 
 The Contributor Guide provides detailed instruction on how to get your ideas and bug fixes seen and accepted, including:
 1. [Find something](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/where-to-contribute.md) to work on (Find what's your intrest)
@@ -7,7 +9,7 @@ The Contributor Guide provides detailed instruction on how to get your ideas and
 1. How to open a pull request
 
 
-## Membership
+### Membership
 
 We encourage all contributors to become members. We aim to grow an active, healthy community of contributors, reviewers, and code owners. Learn more about requirements and responsibilities of membership in our [Community Membership] page.
 
