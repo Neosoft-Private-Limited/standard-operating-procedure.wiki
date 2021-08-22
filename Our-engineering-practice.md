@@ -12,6 +12,9 @@ Involves closer collaboration and a shared responsibility between development an
 ### Team Agility
 Team Agility is based on principles which have proven to be valuable and recognizes no one-size-fits-all. It is defined by looking at what is needed to be accomplished at the team level and then incorporates practices when appropriate. This enables a concrete set of practices while being tailored for the teams using it. External read -> [Don’t Let Teamwork Get in the Way of Agility](https://hbr.org/2020/05/dont-let-teamwork-get-in-the-way-of-agility), by HBR
 
+### Collaboration
+The importance of collaboration and transparency can’t be overstated. While automation and the efficient use of applications and services is an important part of DevOps, the human element behind DevOps can’t be ignored. Planning, staging environments, testing and systems in production leads to a holistic understanding of your architecture and services, driving organizational knowledge, operational efficiency, and business value.
+
 
 ### DevSecOps Practice
 Security has traditionally been the final hurdle in the development life cycle. Iterative development workflows can make security a release bottleneck. Customers don't have enough security people to test all of their code, and hiring more security analysts won't automatically reduce the friction between app sec and engineering teams. Only testing major releases, or limiting tests to certain apps, leaves weak spots hackers can exploit. They need a way to **balance risk and business agility**. Instead of waiting for security at the end of the development process, they want to **include it within their DevOps workflow**.
