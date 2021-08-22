@@ -6,6 +6,7 @@ The Contributor Guide provides detailed instruction on how to get your ideas and
 1. Create an issue from discussion
 1. How to [open a pull request](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-to-create-pull-request)
 1. How do [we work](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-we-work%3F)
+1. Our [engineering practice](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/Our-engineering-practice)
 
 ### Membership
 
