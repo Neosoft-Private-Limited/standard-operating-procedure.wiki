@@ -11,5 +11,4 @@
 * How to split user story 
 * How to estimate
 * How to Agile Retrospectives : Speed Boat Retrospective
-
-##Estimation practice
+* Estimation [guidance](https://github.com/NeoSOFT-Technologies/standard-operating-procedure/wiki/How-to-estimate)
