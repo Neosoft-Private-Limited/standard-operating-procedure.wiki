@@ -13,7 +13,7 @@ in days| <ul><li>1 point = half day or one day(usp:1)</li><li>2 point = 2 days(u
 ## **Epic**
 An Epic can be defined as a big chunk of work that has one common objective. It could be a feature, customer request or business requirement
 
-Unit | Usecase (label) | Rules 
+Unit | Usecase (label) | Practice
 ------------ | ------------- | -------------- 
 in weeks | <ul><li>1 point = half week or a week (ep:1)</li><li>2 point = 2 week (ep:2)</li><li>3 point = 3 week (ep:3)</li><li>5 point = 5 week (ep:5)</li><li>8 point = 8 week (ep:8) * break 3 + 5 as two epic</li></ul> | <ul><li>Use (1) epic point for research activities</li><li>(8) epic point for maximum</li><li>**Note:** Use epic name "EP - Heavy Weight" for items such as surprise, shocks or unplanned and impediments in a quarter</li></ul>
 
