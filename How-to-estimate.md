@@ -8,7 +8,7 @@ The smallest unit track work. A task should be completed by one person on the te
 
 Unit | Usecase (label) | Practice
 ------------ | ------------- | -------------- 
-in days| <ul><li>1 point = half day or one day(usp:1)</li><li>2 point = 2 days(usp:2)</li><li>3 point = 3 days(usp:3)</li><li>5 point = 5 days(usp:5)</li><li>8 point = 8 days(usp:8) * break 3 + 5 as two user story</li></ul> | <ul><li> Use (2) point for POC related item</li><li>(8) point for maximum</li><li>**Note:** Use user story "US - Heavy Weight" used for items such as surprise, shocks or unplanned and impediments (attach US to Epic for the quarter</li></ul>
+in hour/s| <ul><li>3 point = 3 hours(tp:3)</li><li>3 point = 5 hours(tp:5)</li><li>3 point = 8 hours(tp:8)</li></ul> | <ul><li> (2) point for quick research item</li><li>(8) point for maximum</li><li>**Note** Task items such as surprise, shocks or unplanned and impediments must be attach to sprint story name 'US - Heavy Weight'</li></ul>
 
 ## **User story**
 A user story is a short, informal, plain language description of what a user wants to do within a software product to gain something they find valuable.
