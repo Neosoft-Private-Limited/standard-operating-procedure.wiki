@@ -11,7 +11,7 @@ Philosophy, methods, and approaches to solving problems that are intrinsically m
 
 Area | Link | Description
 ------------ | ------------- | - 
-CQRS implementation on serverless |  [serverless/cqrs-implementation](https://github.com/NeoSOFT-Technologies/concept-to-poc/tree/main/serverless/cqrs-implementation.md) | use cases where we have separate scaling, modelling and performance requirements for read/write use cases and consistency model is eventual
+CQRS implementation on serverless |  [serverless/cqrs-implementation](https://github.com/NeoSOFT-Technologies/architectural-blueprints/blob/main/serverless/cqrs-implementation.md) | use cases where we have separate scaling, modelling and performance requirements for read/write use cases and consistency model is eventual
 
 
 ## Guidelines
