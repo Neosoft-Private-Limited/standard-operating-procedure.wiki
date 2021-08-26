@@ -1,0 +1,1 @@
+https://github.com/NeoSOFT-Technologies/standard-operating-procedure/blob/main/img/ci-cd-workflow.png
