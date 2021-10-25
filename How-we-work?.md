@@ -3,7 +3,7 @@
 * We are [highly effective and high performing](https://www.youtube.com/watch?v=cJ8aia6PmWk) team
 * We are [self managing](https://www.youtube.com/watch?v=ddZc4kDn_-I) team
 * Our [Habits](https://www.youtube.com/watch?v=WFc08j9eorQ) we practice
-* Know know [how you are?](https://www.youtube.com/watch?v=JLUOlLRbazA)
+* Know [how you are?](https://www.youtube.com/watch?v=JLUOlLRbazA)
 
 ## Team practice
 * How we [work and our values](https://www.youtube.com/watch?v=CoaoQfBG1Nk)
