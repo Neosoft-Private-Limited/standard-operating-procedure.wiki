@@ -15,7 +15,7 @@ A user story is a short, informal, plain language description of what a user wan
 
 Unit | Usecase (label) | Practice
 ------------ | ------------- | -------------- 
-in days| <ul><li>1 point = half day or one day</li><li>2 point = 2 days</li><li>3 point = 3 days</li><li>5 point = 5 days</li><li>8 point = 8 days * break 3 + 5 as two user story</li></ul> | <ul><li> Use (2) point for POC related item</li><li>(8) point for maximum</li><li>**Note:** Use user story "Heavy Weight" used for items such as surprise, shocks or unplanned and impediments (attach US to Epic for the quarter</li></ul>
+in days| <ul><li>1 point = half day or one day</li><li>2 point = 2 days</li><li>3 point = 3 days</li><li>5 point = 5 days</li><li>8 point = 8 days * break 3 + 5 as two user story</li></ul> | <ul><li>(2) point for POC related item</li><li>(8) point for maximum</li><li>**Note:** Use user story "Heavy Weight" used for items such as surprise, shocks or unplanned and impediments (attach US to Epic for the quarter</li></ul>
 
 ## **Epic**
 An Epic can be defined as a big chunk of work that has one common objective. It could be a feature, customer request or business requirement
