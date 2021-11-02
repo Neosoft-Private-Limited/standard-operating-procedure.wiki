@@ -17,12 +17,12 @@ Unit | Usecase (label) | Practice
 ------------ | ------------- | -------------- 
 in days| <ul><li>1 point = half day or one day</li><li>2 point = 2 days</li><li>3 point = 3 days</li><li>5 point = 5 days</li><li>8 point = 8 days * break 3 + 5 as two user story</li></ul> | <ul><li>(2) point for POC related item</li><li>(8) point for maximum</li><li>**Note:** Use user story "Heavy Weight" used for items such as surprise, shocks or unplanned and impediments (attach US to Epic for the quarter</li></ul>
 
-## **Epic**
-An Epic can be defined as a big chunk of work that has one common objective. It could be a feature, customer request or business requirement
+## **Feature**
+A Feature can be defined as a big chunk of work that has one common objective. It could be a feature, customer request or business requirement
 
 Unit | Usecase (label) | Practice
 ------------ | ------------- | -------------- 
-in weeks | <ul><li>1 point = half week or a week </li><li>2 point = 2 week </li><li>3 point = 3 week </li><li>5 point = 5 week</li><li>8 point = 8 week  * break 3 + 5 as two epic</li></ul> | <ul><li>(1) epic point for research activities</li><li>(8) epic point for maximum</li><li>**Note:** Use epic name "Heavy Weight" for items such as surprise, shocks or unplanned and impediments in a quarter</li></ul>
+in weeks | <ul><li>1 point = half week or a week </li><li>2 point = 2 week </li><li>3 point = 3 week </li><li>5 point = 5 week</li><li>8 point = 8 week  * break 3 + 5 as two feature</li></ul> | <ul><li>(1) point for research activities</li><li>(8) point for maximum</li></ul>
 
 
-### Note - Estimation practice would be revisited after one quarter (November 21, 1st week)
+### Note - Estimation practice would be revisited after one quarter (January 2022, 2nd week)
